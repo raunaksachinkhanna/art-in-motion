@@ -93,6 +93,8 @@ Before showing anything, check the browser console for errors and look at screen
 
 ## Ideas he has floated or liked
 
+- **Next up: Golden Temple (Sri Harmandir Sahib, Amritsar).** Full build brief in `specs/golden-temple.md`. Amritsar is Raunak's city, so treat it with extra care.
+- Later India ideas: Varanasi ghats at Ganga aarti, Hawa Mahal with kites for Makar Sankranti (mid-January), Gateway of India in the monsoon, a Raja Ravi Varma or Amrita Sher-Gil painting. Avoid modern buildings still under copyright (Lotus Temple, Statue of Unity).
 - Klimt's *The Kiss* (shimmering gold mosaic), Turner's stormy seas, Hokusai's *Red Fuji* through dawn colors, Munch's *The Scream*.
 - More Indian landmarks.
 - Repost India Gate around **Republic Day (26 January)**, maybe with a new tricolor-focused clip.
@@ -105,6 +107,7 @@ README.md       public description (update it when adding a piece)
 LICENSE         MIT, (c) Raunak Khanna
 .nojekyll       serve files as-is on Pages
 tools/capture.py screenshots, videos and GIFs
+specs/          build briefs for upcoming pieces
 CLAUDE.md       this file
 ```
 Commit as Raunak Khanna <raunaksachinkhanna@gmail.com>.
